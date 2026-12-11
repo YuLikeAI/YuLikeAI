@@ -7,6 +7,7 @@ heavyweight ones give up.
   a ~1 MB Android-x86 emulator manager (Rust + QEMU) for PCs that commercial
   emulators have abandoned. Hardware acceleration, a toggleable module system and
   a measured RAM budget.
+- 🚧 This is the first of several repositories. More small, focused tools are coming.
 - 🧪 Measurements over claims: every number in my READMEs comes with the method,
   the run count, and the failures I hit on the way. Negative results are
   documented too — they save someone time.
@@ -21,14 +22,8 @@ heavyweight ones give up.
 
 ## Support
 
-If something here saved you time, you can say thanks — it keeps the projects going:
+No donation links — just the useful kind of support:
 
 - ⭐ **Star** the repository you used. It costs nothing and genuinely helps.
-- 🐛 Found a bug, or want a feature? Open an issue.
-- ☕ Want to donate? Add your link in `README.md` under this line.
-
-<!--
-Support links go here, e.g.:
-- ☕ [Buy me a coffee](https://www.buymeacoffee.com/yourname)
-- 💖 [GitHub Sponsors](https://github.com/sponsors/YuLikeAI)
--->
+- 🐛 **Open an issue** if something breaks. A good bug report is worth more than money.
+- 💬 Tell me if one of these tools saved you time — I like knowing what actually gets used.
